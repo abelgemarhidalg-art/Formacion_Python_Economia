@@ -1,0 +1,54 @@
+RUTINA DE CADA SESIÓN
+Proyecto: formacion-python-economia
+=====================================================
+
+1. EMPEZAR
+-----------------------------------------------------
+1. Abre VS Code. Si no se abre solo con tu proyecto:
+   Archivo -> Abrir carpeta -> formacion-python-economia
+2. Abre la terminal (Ctrl+ñ).
+3. Comprueba que ves (.venv) al principio de la línea.
+   Si no, escribe:
+       .venv\Scripts\activate
+4. (Recomendado) Escribe:
+       git pull
+   Descarga de GitHub lo último por si hubo cambios.
+   Si trabajas solo desde este ordenador, normalmente dirá
+   "Already up to date".
+
+
+2. TRABAJAR
+-----------------------------------------------------
+1. Crea o abre archivos .py y escribe código.
+   Guarda con Ctrl+S cada poco.
+2. Ejecuta con el triángulo de arriba a la derecha, o en la
+   terminal con:
+       python nombre_archivo.py
+3. Para notebooks (.ipynb): ábrelos en VS Code y, arriba a la
+   derecha, pulsa "Seleccionar kernel" y elige el que ponga .venv.
+
+
+3. GUARDAR EL PROGRESO EN GITHUB
+   (al terminar, o cada vez que completes algo)
+-----------------------------------------------------
+   git status
+   git add .
+   git commit -m "Describe lo que has hecho"
+   git push
+
+ - git status: te enseña qué archivos han cambiado. Es solo para
+   mirar.
+ - git add . : marca todos los cambios para guardar. El punto
+   significa "todo lo que ha cambiado".
+ - git commit -m "...": crea la versión. El mensaje debe decir
+   qué hiciste, por ejemplo "Ejercicios semana 1".
+ - git push: lo sube a GitHub. Recarga la página del repo para
+   comprobarlo.
+
+
+4. CERRAR
+-----------------------------------------------------
+1. Asegúrate de haber hecho el commit y el push.
+2. Escribe "deactivate" para salir del entorno
+   (opcional: cerrar VS Code ya lo desactiva).
+3. Cierra VS Code.
